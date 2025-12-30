@@ -1,0 +1,8 @@
+-- Reset Character Script
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+-- Reset the character
+if player.Character then
+    player.Character:BreakJoints()  -- This will effectively "kill" your character and respawn it
+end
